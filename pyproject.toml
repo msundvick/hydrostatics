@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Default template for PDM package"
 authors = [{ name = "Michael Sundvick", email = "msundvick@sailgp.com" }]
 dependencies = [
-    "numpy>=1.10.4",
+    "numpy>=1.10.4,<1.22",
     "scipy>=1.1.2",
     "pandas>=1.1.3",
     "trimesh>=3.5.5,<4",
@@ -17,6 +17,8 @@ dependencies = [
     "python-markdown-math==0.8",
     "markdown==3.1.1",
     "matplotlib>=3.5.1",
+    "pip>=24.0",
+    "setuptools<70.0.0",
 ]
 requires-python = ">=3.7.0,<3.10"
 readme = "README.md"
